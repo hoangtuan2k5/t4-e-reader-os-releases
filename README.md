@@ -26,7 +26,7 @@ Dùng cùng tài khoản T4 trên web và Kindle, sau đó chọn **Cài đặt 
 
 Ảnh được render từ giao diện Kindle với dữ liệu và bìa sách mẫu, ở kích thước 758 × 1024; bấm vào ảnh để xem lớn.
 
-> Các lựa chọn hai hoặc bốn sách, bìa EPUB và nhóm Cài đặt trong ảnh thuộc bản phát triển sau v1.17.0, chưa có trong gói tải v1.17.0.
+> Các lựa chọn hai hoặc bốn sách, bìa EPUB và nhóm Cài đặt trong ảnh có từ T4 v1.18.0.
 
 ### Trang chủ và cài đặt
 
