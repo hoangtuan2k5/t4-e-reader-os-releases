@@ -17,8 +17,11 @@ Khi nâng cấp qua USB, sao lưu plugin cũ ra ngoài `plugins/` trước khi t
 
 ## Dùng trên web
 
-- **[Chơi cờ trực tuyến](https://chess.hoangtuan.dev):** tìm trận, mời bạn và phân tích ván cờ.
-- **[Nhập từ vựng](https://vocab-ko.hoangtuan.dev):** tạo bộ thẻ, thêm từ và đồng bộ với Kindle.
+Truy cập **[Không gian T4](https://t4r.hoangtuan.dev/)** để dùng các tính năng tại cùng một nơi:
+
+- **[Cờ vua](https://t4r.hoangtuan.dev/chess):** chơi trực tuyến, phân tích ván cờ và luyện tập.
+- **[Từ vựng & Flashcard](https://t4r.hoangtuan.dev/vocab):** tạo bộ thẻ, thêm từ và đồng bộ với Kindle.
+- **[Thư viện sách](https://t4r.hoangtuan.dev/library):** xem kho cộng đồng hoặc kết nối kho WebDAV cá nhân.
 
 Dùng cùng tài khoản T4 trên web và Kindle, sau đó chọn **Cài đặt → Tài khoản & Đồng bộ → Đồng bộ từ vựng & bộ thẻ ngay**.
 
